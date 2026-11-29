@@ -9,7 +9,7 @@ index.html          — Homepage with book grid and scrolling cover ticker
 about.html
 contact.html
 videos.html
-books/              — One HTML file per book (11 books total)
+books/              — One HTML file per book (12 books total)
 css/style.css       — Single shared stylesheet
 img/                — Cover images (avif, jpg, png) and button assets
 ```
@@ -33,6 +33,7 @@ python3 -m http.server 8080 --directory /home/aabel/github/memoriesfond & sleep 
 - I Like Earth
 - Slice & Ice
 - Walking with Dad
+- King Irving
 
 **Christian children's picture books**:
 - Zac in a Santa Hat
@@ -71,3 +72,4 @@ Most slugs match the book filename, except Big Bad Wolf's Birthday which uses `/
 | Slice & Ice | /slice-and-ice |
 | Walking with Dad | /walking-with-dad |
 | The Farmer's Crop | /the-farmers-crop |
+| King Irving | (new — not on the Wix site) |
