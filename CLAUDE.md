@@ -44,6 +44,7 @@ python3 -m http.server 8080 --directory /home/aabel/github/memoriesfond & sleep 
 ## Conventions
 
 - Nav and footer are duplicated in every HTML file — update all of them when adding pages or changing nav items.
+- The Books dropdown is kept in alphabetical order by title (leading "A"/"The" included, e.g. "The Farmer's Crop" sorts under T).
 - Book detail pages live in `books/` and use `../` relative paths for CSS, images, and nav links.
 - Fonts: Mali (brand/headings) and Lato (body) loaded from Google Fonts.
 - Icons: Font Awesome 6.5.1 via CDN.
