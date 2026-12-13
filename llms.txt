@@ -2,7 +2,7 @@
 
 > Memories Fond is the children's picture book brand of author Andrew Abel. He writes heartwarming, humorous, rhyming picture books for ages 3-12 — secular family stories and Christian children's stories — often illustrated by Graeme Holding or Carolyn Chaffee Lee. Andrew is based in Silicon Valley, California, originally from Helsby, Cheshire, England.
 
-All books are self-published, available in hardcover/paperback via Amazon, Barnes & Noble, and IngramSpark, and are catalogued in WorldCat for library access. Free read-aloud and animated videos of most books are on the [Memories Fond YouTube channel](https://www.youtube.com/@memoriesfond1953/videos).
+All books are self-published, available in hardcover/paperback via Amazon, Barnes & Noble, and IngramSpark, and are catalogued in WorldCat for library access. Free read-aloud and animated videos of most books are on the [Memories Fond YouTube channel](https://www.youtube.com/@memoriesfond1953/videos). Andrew also reads his books aloud on the free [Memories Fond Storytime podcast](https://memoriesfond.com/podcast.html), one complete book per episode, on [Spotify](https://open.spotify.com/show/6pQA2pLkMdCbsejYCWUihQ), [Amazon Music](https://music.amazon.com/podcasts/769e4352-1a93-4dcd-af81-fb28c69526bc) and Alexa ("Alexa, play Memories Fond Storytime").
 
 For full book texts, blurbs, and metadata in one place, see [llms-full.txt](https://memoriesfond.com/llms-full.txt).
 
@@ -11,6 +11,7 @@ For full book texts, blurbs, and metadata in one place, see [llms-full.txt](http
 - [Home](https://memoriesfond.com/index.html): Book catalog and brand overview.
 - [About Andrew Abel](https://memoriesfond.com/about.html): Author biography.
 - [Videos](https://memoriesfond.com/videos.html): Free read-aloud and animated videos of the books.
+- [Podcast](https://memoriesfond.com/podcast.html): Memories Fond Storytime, a free podcast of Andrew reading 11 of his books aloud, one book per episode.
 - [Contact](https://memoriesfond.com/contact.html): Contact, book signings/author visits, and reader submissions.
 
 ## Children's picture books (secular)

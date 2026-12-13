@@ -9,6 +9,7 @@ index.html          — Homepage with book grid and scrolling cover ticker
 about.html
 contact.html
 videos.html
+podcast.html        — "Memories Fond Storytime" podcast: listen links + episode list
 books/              — One HTML file per book (13 books total)
 css/style.css       — Single shared stylesheet
 img/                — Cover images (avif, jpg, png) and button assets
@@ -51,6 +52,7 @@ python3 -m http.server 8080 --directory /home/aabel/github/memoriesfond & sleep 
 - Images: prefer `.avif` for new covers; `.jpg`/`.png` are legacy.
 - The homepage book grid is shuffled randomly on each load (JS at bottom of `index.html`).
 - Brand color accent: `#e07b39` (orange).
+- Book pages with a podcast episode have a green `.listen-btn-episode` "Listen" button at the end of `.buy-links`. Apple Podcasts isn't live yet: its button is a commented-out placeholder in podcast.html. Add it there, and in llms.txt and llms-full.txt, once approved.
 
 ## External data
 
