@@ -53,6 +53,7 @@ python3 -m http.server 8080 --directory /home/aabel/github/memoriesfond & sleep 
 - The homepage book grid is shuffled randomly on each load (JS at bottom of `index.html`).
 - Brand color accent: `#e07b39` (orange).
 - Book pages with a podcast episode have a green `.listen-btn-episode` "Listen" button at the end of `.buy-links`. Apple Podcasts isn't live yet: its button is a commented-out placeholder in podcast.html. Add it there, and in llms.txt and llms-full.txt, once approved.
+- Those book pages also have an `.alexa-line` right after `.buy-links`: "Alexa, play Memories Fond Storytime". Always write "play", never "read": "read" sends Alexa to Kindle or Audible.
 
 ## External data
 
