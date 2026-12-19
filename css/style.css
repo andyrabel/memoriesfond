@@ -227,6 +227,7 @@ section h2 {
   float: right;
   margin: 0 0 1.5rem 2rem;
   width: 200px;
+  height: auto;
   border-radius: 8px;
   box-shadow: 4px 4px 14px rgba(0,0,0,0.15);
 }
