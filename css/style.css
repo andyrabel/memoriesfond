@@ -253,6 +253,24 @@ section h2 {
   font-size: 1rem;
 }
 .about-section a { color: #e07b39; }
+.about-verse {
+  clear: both;
+  margin: 2.5rem auto 0;
+  max-width: 560px;
+  text-align: center;
+  font-style: italic;
+  color: #555;
+}
+.about-section .about-verse p {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+.about-verse cite {
+  font-size: 0.8rem;
+  font-style: normal;
+  color: #777;
+}
 
 /* ── Footer ── */
 .footer-brand {
